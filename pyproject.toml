@@ -1,12 +1,12 @@
 [project]
-name = "comfyui-viggle-remake-longvideo"
-description = "Long-video Viggle Remake for ComfyUI: Keyframe Until + MiniMax H3 Context Windows + per-window source slicing in one node."
+name = "hj-viggle-remake"
+description = "Long-video Viggle Remake for ComfyUI: Keyframe Until + MiniMax H3 context windows + per-window source slicing, reference images and prompt text in one node."
 version = "1.1.0"
 license = { file = "LICENSE" }
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/SGUN-father/ComfyUI-Viggle-Remake-LongVideo"
+Repository = "https://github.com/hongjing66666-collab/HJ-Viggle-Remake"
 
 [tool.comfy]
 PublisherId = ""
